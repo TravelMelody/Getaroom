@@ -1,6 +1,6 @@
 # Getaroom — Cari Ruang Kosong Kampus
 
-**Getaroom** adalah prototype aplikasi web *mobile-first* untuk membantu mahasiswa menemukan ruang kelas kosong di lingkungan kampus (FMIPA UNNES), memantau jadwal ujian/kelas secara *real-time*, melakukan check-in ruangan, dan mengelola ruang favorit.
+**Getaroom** adalah prototype aplikasi web *mobile-first* untuk membantu mahasiswa menemukan ruang kelas kosong di lingkungan kampus, memantau jadwal ujian/kelas secara *real-time*, melakukan check-in ruangan, dan mengelola ruang favorit.
 
 ---
 
