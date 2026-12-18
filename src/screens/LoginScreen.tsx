@@ -169,8 +169,13 @@ export function LoginScreen() {
         </p>
       </form>
 
+      <p className="mt-4 px-2 text-center text-[10px] leading-relaxed text-[#526b7f]/85">
+        Hanya prototype untuk keperluan tugas perkuliahan. Data yang digunakan mungkin sudah tidak
+        relevan.
+      </p>
+
       {/* Bottom Home Indicator */}
-      <div className="mt-4 mx-auto w-[123px] h-[4px] rounded-[2px] bg-[#18364d] shrink-0" />
+      <div className="mt-3 mx-auto w-[123px] h-[4px] rounded-[2px] bg-[#18364d] shrink-0" />
 
       {/* Forgot Password Modal */}
       {forgotOpen && (

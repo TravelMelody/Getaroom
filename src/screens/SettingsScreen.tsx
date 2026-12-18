@@ -138,6 +138,10 @@ export function SettingsScreen() {
               ruang lebih tertib, sehingga pengguna dapat lebih fokus pada kegiatan belajar,
               berdiskusi, dan berkolaborasi.
             </p>
+            <div className="rounded-[12px] bg-[#dfedfa]/65 border border-[#8fbbe3] px-3 py-2.5 text-[11.5px] leading-[1.45] text-[#18364d]">
+              <span className="font-semibold">Catatan:</span> Hanya prototype untuk keperluan tugas
+              perkuliahan. Data yang digunakan mungkin sudah tidak relevan.
+            </div>
             <div className="pt-2 border-t border-[#dfedfa] flex items-center justify-between text-[11px] font-semibold text-[#18364d]">
               <span>Versi 1.0.0</span>
               <span className="text-[#4b83b0]">@kelompok 11 · UNNES</span>

@@ -1,5 +1,8 @@
 # Getaroom — Cari Ruang Kosong Kampus
 
+> [!IMPORTANT]
+> **Hanya prototype untuk keperluan tugas perkuliahan.** Data jadwal dan ketersediaan ruang yang digunakan mungkin sudah tidak relevan.
+
 **Getaroom** adalah prototype aplikasi web *mobile-first* untuk membantu mahasiswa menemukan ruang kelas kosong di lingkungan kampus, memantau jadwal ujian/kelas secara *real-time*, melakukan check-in ruangan, dan mengelola ruang favorit.
 
 ---
@@ -39,19 +42,30 @@
 
 ## Cara Menjalankan Secara Lokal
 
-**Prasyarat:** [Node.js](https://nodejs.org) versi LTS.
+### 1. Yang Perlu Di-download
+1. **Node.js (wajib):** Buka **https://nodejs.org**, lalu download dan install versi **LTS (Recommended For Most Users)**.
+2. **Project Getaroom dari GitHub:**
+   - **Cara termudah (Download ZIP):** Di halaman repository GitHub ini, klik tombol hijau **`<> Code`** → pilih **`Download ZIP`**, lalu ekstrak file ZIP ke sebuah folder.
+   - **Atau via Git:**
+     ```bash
+     git clone <url-repository>
+     cd getaroom
+     ```
+
+### 2. Menjalankan Aplikasi
+Buka **Terminal / Command Prompt (CMD) / PowerShell** di dalam folder project hasil ekstrak/clone, lalu jalankan:
 
 ```bash
-# 1. Install dependensi
+# 1. Install dependensi (cukup sekali di awal)
 npm install
 
 # 2. Jalankan server pengembangan
 npm run dev
 ```
 
-*(Untuk Windows PowerShell, jika terkena aturan Execution Policy, gunakan `npm.cmd install` dan `npm.cmd run dev`.)*
+*(Catatan untuk Windows PowerShell: jika muncul error Execution Policy, gunakan `npm.cmd install` dan `npm.cmd run dev`.)*
 
-Buka **`http://localhost:5173/`** di browser.
+Setelah muncul alamat **`http://localhost:5173/`**, buka link tersebut di browser (Chrome / Edge / Firefox).
 
 ### Build Produksi
 

@@ -25,7 +25,7 @@ export function MobileShell({
     <div className="min-h-[100dvh] w-full flex flex-col items-center justify-center sm:py-3 sm:px-4">
       {/* Mobile Device Frame */}
       <div
-        className={`relative w-full h-[100dvh] sm:w-[390px] sm:h-[min(844px,calc(100dvh-24px))] sm:rounded-[34px] sm:border-[2.5px] sm:border-[#18364d] sm:shadow-[0_24px_60px_rgba(24,54,77,0.22)] overflow-hidden flex flex-col ${backgroundClass}`}
+        className={`relative w-full h-[100dvh] sm:w-[390px] sm:h-[min(844px,calc(100dvh-52px))] sm:rounded-[34px] sm:border-[2.5px] sm:border-[#18364d] sm:shadow-[0_24px_60px_rgba(24,54,77,0.22)] overflow-hidden flex flex-col ${backgroundClass}`}
       >
         {/* Top Status Bar (stays on top of overlay transparently) */}
         <header
@@ -88,6 +88,12 @@ export function MobileShell({
           </div>
         )}
       </div>
+
+      {/* Subtle Prototype Disclaimer outside frame on Desktop */}
+      <p className="hidden sm:block mt-2.5 max-w-[390px] text-center text-[10.5px] leading-snug text-[#18364d]/70 px-2">
+        Hanya prototype untuk keperluan tugas perkuliahan. Data yang digunakan mungkin sudah tidak
+        relevan.
+      </p>
     </div>
   );
 }
