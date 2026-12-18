@@ -1,0 +1,21 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="77.5776" height="126.948" viewBox="0 0 77.5776 126.948" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 1">
+<path id="door" d="M0.628159 125.951V0.947296L38.9458 17.1355V107.59L0.628159 125.951Z" fill="url(#paint0_linear_0_17)" stroke-width="1.25632" stroke="url(#paint1_linear_0_17)"/>
+<path id="Vector 1" d="M0.314091 0.947284H76.9495V125.951H0.314091" stroke-width="1.25632" stroke="url(#paint2_linear_0_17)"/>
+<circle id="Ellipse 1" cx="33.6065" cy="63.7632" r="2.51264" fill="#18364D"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_17" x1="19.787" y1="0.947296" x2="19.787" y2="125.951" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C5DDF3"/>
+<stop offset="1" stop-color="#A1C6E8"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_17" x1="19.787" y1="0.947296" x2="19.787" y2="125.951" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C5DDF3"/>
+<stop offset="1" stop-color="#A1C6E8"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_17" x1="38.6318" y1="0.947284" x2="38.6318" y2="125.951" gradientUnits="userSpaceOnUse">
+<stop stop-color="#C5DDF3"/>
+<stop offset="1" stop-color="#A1C6E8"/>
+</linearGradient>
+</defs>
+</svg>
